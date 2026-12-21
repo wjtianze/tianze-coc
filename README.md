@@ -29,7 +29,7 @@ FirstLight CR 的作者把探针、APK 构建工具、战斗环境、训练代�
 [FirstLight CR](https://github.com/Jaasssoooonnnnn/FirstLight_CR)。
 
 > 说明：tianze-coc 的代码是针对部落冲突 / Atrasis 私服客户端独立编写的，没有复制 FirstLight CR 的源码；
-> 借鉴的是方法、架构与设计思想。两个项目均采用 Apache-2.0。
+> 借鉴的是方法、架构与设计思想。FirstLight CR 采用 Apache-2.0，本项目采用 [MITNC-1.0](LICENSE)。
 
 ---
 
@@ -134,4 +134,4 @@ python -m unittest discover -s tests -t .
 
 ## 许可
 
-[Apache-2.0](LICENSE)
+[MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)
