@@ -1,5 +1,7 @@
 # tianze-coc
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE "MIT + NO CLAUDE (MITNC-1.0)")
+
 把部落冲突（Clash of Clans）客户端本身改造成可编程的战斗模拟器：注入探针接管引擎，
 Python 侧提供 `reset / step` 战斗环境，可离线反复开局、任意换阵型、锁步加速，为训练进攻 AI 做好底层与中间层。
 
